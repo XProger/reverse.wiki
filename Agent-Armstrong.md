@@ -17,20 +17,20 @@ Each FILE_INFO is a structure:
 ### *.BIN (Animation)
 | Size | Description |
 | ---- | ----------- |
-| 4    | Number of animation frames |
-| N * uint32 | Frame offsets relative to the offset value |
-| 4 | Number of palette colors (16 or 256) |
-| N * uint16 | Palette colors |
-| N * FRAME | Frames data |
+| 4 (F)   | Number of animation frames |
+| F * uint32 | Frame offsets relative to the offset value |
+| 4 (P) | Number of palette colors (16 or 256) |
+| P * uint16 | Palette colors |
+| F * FRAME | Frames data |
 
 FRAME structure
 | Size | Description |
 | ---- | ----------- |
-| 1    | Width (0 = 256) |
-| 1    | Height (0 = 256) |
+| 1 (W)    | Width (0 = 256) |
+| 1 (H)   | Height (0 = 256) |
 | 1    | X-offset |
 | 1    | Y-offset |
-| N    | Indexed image data (4- or 8-bit) |
+| W * H / (2 or 1) | Indexed image data (4- or 8-bit) |
 
 ### *.MOD (TODO)
 3D model file
