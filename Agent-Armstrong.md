@@ -4,7 +4,7 @@ King of the Jungle WAD (version 1)
 | Size | Description |
 | ---- | ----------- |
 | 12   | "KotJCo01Dir " signature |
-| 4    | Number of files |
+| 4 (N)   | Number of files |
 | N * FILE_INFO | FILE_INFO |
 
 Each FILE_INFO is a structure:
