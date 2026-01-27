@@ -26,8 +26,8 @@ Each FILE_ENTRY is a structure:
 FRAME structure
 | Size | Description |
 | ---- | ----------- |
-| 1    | Width |
-| 1    | Height |
+| 1    | Width (0 = 256) |
+| 1    | Height (0 = 256) |
 | 1    | X-offset |
 | 1    | Y-offset |
 | N    | Indexed image data (4- or 8-bit) |
