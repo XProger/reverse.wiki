@@ -11,7 +11,7 @@ Each FILE_INFO is a structure:
 | Size | Description |
 | ---- | ----------- |
 | 16   | File name with extension |
-| 4    | Offset to the file data in CC |
+| 4    | Offset to the file data (absolute) |
 | 4    | Size of the file |
 
 ### *.BIN (Animation)
