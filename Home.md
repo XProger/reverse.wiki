@@ -4,6 +4,7 @@ Welcome to the reverse wiki!
 * _**[[Common]]**_
 * [[Agent Armstrong]]
 * [[Army Men 3D]]
+* [[Apocalypse]]
 * [[Auto Destruct]]
 * [[Exhumed / Powerslave]]
 * [[Fighting Force]]
