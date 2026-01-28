@@ -11,7 +11,8 @@ CD.HED contains the list of FILE_INFO structures, describes what CD.WAD file con
 
 ### *.BIN (TODO)
 
-### *.BMR (TODO)
+### *.BMR
+A simple RAW loading/title screen images, 512x240 16-bit 1555 color format (English, French, Italian, German variations)
 
 ### *.DAT (TODO)
 
