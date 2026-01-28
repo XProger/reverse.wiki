@@ -20,3 +20,6 @@ VAG sample binary
 
 ### *.VAB (TODO)
 VH+VB
+
+### *.SEQ (TODO)
+Music sequence
